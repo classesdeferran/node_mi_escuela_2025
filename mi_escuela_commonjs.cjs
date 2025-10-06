@@ -13,23 +13,22 @@
 // Pau Guerra tienes 66 años, tu descuento es del 10% y el importe de tu matrícula es de 225 € 
 
 
-const fs = require('node:fs')
+// const fs = require('node:fs')
 
-const alumnoFS = fs.readFileSync('alumnos.js', "utf-8", (error) => {
-    if (error) {console.log(error);}
-    console.log("Lectura correcta");
-})
-console.log( alumnoFS);
+// const alumnoFS = fs.readFileSync('alumnos.js', "utf-8", (error) => {
+//     if (error) {console.log(error);}
+//     console.log("Lectura correcta");
+// })
+// console.log( alumnoFS);
 
-const {readFileSync} = require('node:fs')
-const alumnoFS2 = readFileSync('alumnos.js', "utf-8", (error) => {
-    if (error) {console.log(error);}
-    console.log("Lectura correcta");
-})
-console.log( alumnoFS);
+// const {readFileSync} = require('node:fs')
+// const alumnoFS2 = readFileSync('alumnos.js', "utf-8", (error) => {
+//     if (error) {console.log(error);}
+//     console.log("Lectura correcta");
+// })
+// console.log( alumnoFS);
 
-const {alumnos , precioBaseMatricula} = require('./alumnos');
-const { error } = require('node:console');
+const {alumnos , precioBaseMatricula} = require('./alumnos_commonjs.cjs');
 
 console.log(alumnos);
 console.log(precioBaseMatricula);

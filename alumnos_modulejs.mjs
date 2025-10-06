@@ -1,7 +1,7 @@
 export const alumnos = 
 [
-{"nombre":"Zoe","apellido":"Ramirez","ciudad":"Barcelona","fecha_nacimiento":"2005-08-19","sexo":"M"},
-{"nombre":"David","apellido":"Schmidt","ciudad":"Barcelona","fecha_nacimiento":"2004-12-25","sexo":"H"},
+{"nombre":"Zoe","apellido":"Ramirez","ciudad":"Barcelona","fecha_nacimiento":"2015-08-19","sexo":"M"},
+{"nombre":"David","apellido":"Schmidt","ciudad":"Barcelona","fecha_nacimiento":"2014-12-25","sexo":"H"},
 {"nombre":"Cristina","apellido1":"Lemke","ciudad":"Barcelona","fecha_nacimiento":"2005-01-06","sexo":"M"},
 {"nombre":"Esther","apellido1":"Spencer","ciudad":"Barcelona","fecha_nacimiento":"1956-12-19","sexo":"M"},
 {"nombre":"Carmen","apellido1":"Streich","ciudad":"Hospitalet","fecha_nacimiento":"1958-10-15","sexo":"M"},
